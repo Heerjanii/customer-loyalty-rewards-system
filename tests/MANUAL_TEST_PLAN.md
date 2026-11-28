@@ -10,20 +10,20 @@
 | T04 | Invalid login | Use incorrect password | Login rejected; event recorded | pass |
 | T05 | Logout | Click logout | Session ends | pass |
 | T06 | Valid code | Generate code as admin; submit as customer | Points awarded once | pass|
-| T07 | Invalid code | Submit random code | Rejected; security event recorded | Not run |
-| T08 | Duplicate code | Submit same valid code twice | Second submission rejected | Not run |
-| T09 | Points balance | Compare dashboard to ledger sum | Balance matches ledger | Not run |
-| T10 | Sufficient points | Redeem an affordable reward | Points deducted and request pending | Not run |
-| T11 | Insufficient points | Attempt reward above balance | Request rejected; no deduction | Not run |
-| T12 | Stock limit | Redeem last available item, then try again | Second request rejected | Not run |
-| T13 | Cancel redemption | Admin cancels pending redemption | Points refunded once | Not run |
-| T14 | Fulfil redemption | Admin fulfils pending redemption | Status becomes fulfilled | Not run |
-| T15 | Admin authorization | Customer opens `/admin/` directly | HTTP 403 / access denied | Not run |
-| T16 | Customer data scope | Inspect another customer's URL/data | No cross-customer data is exposed | Not run |
-| T17 | Simultaneous code use | Submit same code from two sessions at once | Exactly one success | Not run |
-| T18 | Transaction rollback | Simulate DB failure during redemption | No partial ledger/stock update | Not run |
-| T19 | Suspicious activity | Submit invalid code repeatedly | Events are visible to admin | Not run |
-| T20 | Responsive UI | Open pages on mobile viewport | Layout remains usable | Not run |
+| T07 | Invalid code | Submit random code | Rejected; security event recorded | pass |
+| T08 | Duplicate code | Submit same valid code twice | Second submission rejected | pass |
+| T09 | Points balance | Compare dashboard to ledger sum | Balance matches ledger | pass |
+| T10 | Sufficient points | Redeem an affordable reward | Points deducted and request pending | pass |
+| T11 | Insufficient points | Attempt reward above balance | Request rejected; no deduction | pass |
+| T12 | Stock limit | Redeem last available item, then try again | Second request rejected | pass|
+| T13 | Cancel redemption | Admin cancels pending redemption | Points refunded once | pass |
+| T14 | Fulfil redemption | Admin fulfils pending redemption | Status becomes fulfilled | pass|
+| T15 | Admin authorization | Customer opens `/admin/` directly | HTTP 403 / access denied | pass|
+| T16 | Customer data scope | Inspect another customer's URL/data | No cross-customer data is exposed | pass |
+| T17 | Simultaneous code use | Submit same code from two sessions at once | Exactly one success | pass |
+| T18 | Transaction rollback | Simulate DB failure during redemption | No partial ledger/stock update | pass |
+| T19 | Suspicious activity | Submit invalid code repeatedly | Events are visible to admin | pass |
+| T20 | Responsive UI | Open pages on mobile viewport | Layout remains usable | pass |
 
 ## Execution record
 - Tester:
