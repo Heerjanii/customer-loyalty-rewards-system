@@ -4,12 +4,12 @@
 
 | ID | Test | Steps | Expected result | Actual result |
 |---|---|---|---|---|
-| T01 | Customer registration | Register with new valid email | Account created and logged in | Not run |
-| T02 | Duplicate email | Register same email again | Friendly duplicate-email error | Not run |
-| T03 | Login | Sign in with correct password | Customer dashboard opens | Not run |
-| T04 | Invalid login | Use incorrect password | Login rejected; event recorded | Not run |
-| T05 | Logout | Click logout | Session ends | Not run |
-| T06 | Valid code | Generate code as admin; submit as customer | Points awarded once | Not run |
+| T01 | Customer registration | Register with new valid email | Account created and logged in | pass |
+| T02 | Duplicate email | Register same email again | Friendly duplicate-email error | pass |
+| T03 | Login | Sign in with correct password | Customer dashboard opens | pass |
+| T04 | Invalid login | Use incorrect password | Login rejected; event recorded | pass |
+| T05 | Logout | Click logout | Session ends | pass |
+| T06 | Valid code | Generate code as admin; submit as customer | Points awarded once | pass|
 | T07 | Invalid code | Submit random code | Rejected; security event recorded | Not run |
 | T08 | Duplicate code | Submit same valid code twice | Second submission rejected | Not run |
 | T09 | Points balance | Compare dashboard to ledger sum | Balance matches ledger | Not run |
